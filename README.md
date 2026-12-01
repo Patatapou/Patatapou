@@ -57,7 +57,7 @@ Me interesa construir software, aprender nuevas tecnologías y entender cómo fu
 
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=linux,git,github,vscode,netbeans,androidstudio&perline=8" alt="Herramientas" />
+  <img src="https://skillicons.dev/icons?i=linux,git,github,vscode,netbeans&perline=8" alt="Herramientas" />
 </p>
 
 ---
